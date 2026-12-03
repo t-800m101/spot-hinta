@@ -23,6 +23,8 @@ jobs:
     steps:
     - name: Checkout repo content
       uses: actions/checkout@v7
+    - name: Install dependencies
+      run: pip install pytz requests
     - name: Execute the python script that updates the HTML file and gets the new price data if needed
       run: python generate_html.py
     - name: git add
