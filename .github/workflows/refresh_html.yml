@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repo content
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
     - name: Execute the python script that updates the HTML file and gets the new price data if needed
       run: python generate_html.py
     - name: git add
